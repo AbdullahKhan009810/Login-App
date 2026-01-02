@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="str_goto_profile_u">Go to sample <u>Profile</u> screen.</string>
+    <string name="str_goto_login_u">Go to sample <u>Login</u> screen.</string>
+
+    <!-- Strings for activity_main.xml -->
+    <string name="logo_description">Application Logo</string>
+    <string name="enter_username_label">Enter Username</string>
+    <string name="username_hint">Enter your username here</string>
+    <string name="enter_password_label">Enter Password</string>
+    <string name="password_hint">Enter your password here</string>
+    <string name="login_button_text">Login</string>
+    <string name="reset_button_text">Reset</string>
+
+    <!-- <string name="str_goto_profile_u">Don\'t have an account? Sign up.</string> -->
+
+    <!-- <string name="str_goto_profile_u">Don\'t have an account? Sign up.</string> -->
+</resources>
